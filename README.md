@@ -6,7 +6,7 @@
 Me chamo Artur Tavares, tenho 23 anos e sou de Recife. Sou graduando em **Gestão de TI pela CESAR School**. Tenho experiência no desenvolvimento de soluções escaláveis, com foco em ecossistema .NET, APIs de alto volume e integração com nuvem (Azure). Sou apaixonado por resolver problemas reais através de código limpo e eficiente.
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/arturtmelo" target="_blank">
+  <a href="https://www.linkedin.com/in/artur-tavares-de-melo" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
   <a href="mailto:arturtmelo1@gmail.com">
