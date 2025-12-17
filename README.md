@@ -18,7 +18,7 @@ Me chamo Artur Tavares, tenho 23 anos e sou de Recife. Sou graduando em **Gestã
 
 ### 💼 Experiência Profissional
 
-* **Intelectah** | *Desenvolvedor de Software* (06/2023 - 06/2024)
+* **Intelectah** | *Desenvolvedor de Software* (04/2024 - 04/2025)
     * Desenvolvimento full-stack utilizando **C# e .NET**.
     * Integração de serviços em nuvem com **Azure**.
     * Criação de APIs escaláveis e pipelines de **CI/CD**.
